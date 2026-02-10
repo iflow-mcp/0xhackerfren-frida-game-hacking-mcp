@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "frida-game-hacking-mcp"
+name = "iflow-mcp_0xhackerfren-frida-game-hacking-mcp"
 version = "1.1.0"
 description = "MCP server for game hacking with Frida - Cheat Engine-like memory scanning, hooking, and code injection"
 readme = "README.md"
